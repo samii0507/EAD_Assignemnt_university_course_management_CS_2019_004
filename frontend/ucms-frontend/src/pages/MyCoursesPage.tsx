@@ -40,7 +40,7 @@ export default function MyCoursesPage() {
         }}
       >
         <Container sx={{ py: 3 }}>
-          <Typography variant="h5" sx={{ mb: 2, color: "white" }}>My Courses</Typography>
+          <Typography variant="h5" sx={{ mb: 2, color: "Black" }}>My Courses</Typography>
           <Grid container spacing={2}>
             {enrollments.map(e => {
               const c = courseMap.get(e.courseId);

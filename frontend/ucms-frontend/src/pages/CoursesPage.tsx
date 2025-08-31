@@ -37,18 +37,17 @@ export default function CoursesPage() {
   return (
     <>
       <NavBar />
-      {/* Background wrapper */}
       <Box
         sx={{
           minHeight: "100vh",
-          backgroundImage: `url(${bg})`, // <-- put your image path here
+          backgroundImage: `url(${bg})`, 
           backgroundRepeat: "no-repeat",
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
       >
         <Container sx={{ py: 3 }}>
-          <Typography variant="h5" sx={{ mb: 2, color: "white" }}>
+          <Typography variant="h5" sx={{ mb: 2, color: "Black" }}>
             All Courses
           </Typography>
           <Grid container spacing={2}>

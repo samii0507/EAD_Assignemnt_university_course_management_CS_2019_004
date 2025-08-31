@@ -9,7 +9,7 @@ import { resultsByStudent } from "../api";
 import type { Result } from "../api";
 import { useAuth } from "../context/AuthContext";
 
-// ✅ import the background image (if inside src/images)
+
 import bg from "../images/bg_webapp.jpeg";
 
 export default function ResultsPage() {
@@ -51,7 +51,7 @@ export default function ResultsPage() {
       >
         <Container>
           <Box display="flex" alignItems="center" justifyContent="space-between" sx={{ mb: 2 }}>
-            <Typography variant="h5" sx={{ color: "white" }}>My Results</Typography>
+            <Typography variant="h5" sx={{ color: "Black" }}>My Results</Typography>
             <Button onClick={load} disabled={loading} variant="contained">
               Refresh
             </Button>
